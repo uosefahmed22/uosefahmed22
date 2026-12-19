@@ -1,7 +1,7 @@
 <a name="top"></a>
 <div align="center">
 
-<img width="100%" src="./assets/hero.svg" alt="Youssef Ahmed — .NET Backend Developer, Cairo, Egypt" />
+<img width="100%" src="./assets/night-shift.svg" alt="Youssef Ahmed — .NET Backend Developer, Cairo, Egypt" />
 
 **Open to remote work and relocation**
 
@@ -10,6 +10,8 @@
 [Experience](#experience)　/　[Projects](#projects)　/　[Stack](#stack)　/　[Activity](#activity)　/　[Education](#education)
 
 </div>
+
+<img width="100%" src="./assets/terminal.svg" alt="Illustrated API request from client to server and SQL Database" />
 
 I build ASP.NET Core APIs for hospital software at **KHABEER Group**. Before that, I built a fashion reservation system for an Egyptian client and a volunteer platform for a Saudi client.
 
@@ -23,6 +25,8 @@ I moved counting and pagination to SQL Server, used ID-based subqueries to avoid
 </details>
 
 ## Experience
+
+<img width="100%" src="./assets/timeline.svg" alt="My path from GazlVolunteer to Burgandy Store and KHABEER Group" />
 
 **KHABEER Group** · .NET Backend Developer<br>
 October 2026 – Present
@@ -54,7 +58,7 @@ I worked in a four-person team and deployed the backend for a Saudi volunteer pl
 
 ## Projects
 
-### Tawazon · Nutrition and fitness
+<img width="100%" src="./assets/tawazon.svg" alt="Tawazon · Nutrition and fitness" />
 
 An Arabic app for tracking meals, exercise and progress. The meal builder guides users through food choices to estimate a meal.
 
@@ -73,7 +77,7 @@ The client requests a category and its questions. The authenticated endpoint map
 
 </details>
 
-### ZadElealm · Arabic learning platform
+<img width="100%" src="./assets/zad.svg" alt="ZadElealm · Arabic learning platform" />
 
 Students can follow courses, take timed assessments and download PDF certificates. The server scores submissions and tracks progress.
 
@@ -89,7 +93,7 @@ Students can follow courses, take timed assessments and download PDF certificate
 
 </details>
 
-### Gym Management API
+<img width="100%" src="./assets/gym.svg" alt="Gym Management API" />
 
 An ASP.NET Core API for memberships, classes, attendance, workouts and nutrition plans.
 
@@ -119,7 +123,7 @@ My Computer Science graduation project, graded **Excellent**. I worked on the AS
 
 ## Stack
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,git,docker,githubactions,postman,angular,ts&theme=dark&perline=8" width="360" alt="C#, .NET, Git, Docker, GitHub Actions, Postman, Angular and TypeScript" />
+<img width="100%" src="./assets/stack.svg" alt="C#, .NET, EF Core, SQL Server, xUnit, Docker, Git, Angular, Redis and SignalR" />
 
 | Area | Technologies |
 | --- | --- |
@@ -162,6 +166,8 @@ My Computer Science graduation project, graded **Excellent**. I worked on the AS
 ---
 
 <div align="center">
+
+<img width="100%" src="./assets/footer.svg" alt="Thanks for stopping by!" />
 
 **Have a .NET role or a project in mind?**
 
