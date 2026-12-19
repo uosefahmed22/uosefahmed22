@@ -1,10 +1,9 @@
+<a name="top"></a>
 <div align="center">
 
-# Youssef Ahmed
+<img width="100%" src="./assets/hero.svg" alt="Youssef Ahmed — .NET Backend Developer, Cairo, Egypt" />
 
-**.NET Backend Developer** · Cairo, Egypt · Open to remote work and relocation
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2800&pause=1600&color=8375ED&center=true&vCenter=true&width=485&height=48&lines=GET+%2Fprofile+%E2%86%92+200+OK;C%23+%2B+ASP.NET+Core+%2B+SQL+Server;From+HTTP+requests+to+SQL+queries" alt="C# • ASP.NET Core • SQL Server" />
+**Open to remote work and relocation**
 
 [**Portfolio ↗**](https://uosefahmed22.github.io/)　·　[**LinkedIn ↗**](https://www.linkedin.com/in/youssef-ahmed-eg/)　·　[**Email me**](mailto:uosefahmed0022@gmail.com)
 
@@ -25,7 +24,7 @@ I moved counting and pagination to SQL Server, used ID-based subqueries to avoid
 
 ## Experience
 
-**KHABEER Group** · .NET Backend Developer  
+**KHABEER Group** · .NET Backend Developer<br>
 October 2026 – Present
 
 I work on a multi-tenant hospital information system. I built the Nutrition Plan module from the EF Core data model through the REST endpoints.
@@ -39,14 +38,14 @@ I work on a multi-tenant hospital information system. I built the Nutrition Plan
 
 </details>
 
-**Burgandy Store** · Freelance .NET Developer  
+**Burgandy Store** · Freelance .NET Developer<br>
 April – September 2026
 
 I delivered the reservation API and MVC admin dashboard, then integrated the Angular storefront. Customers can track reservations without creating an account.
 
 [Source code](https://github.com/uosefahmed22/Burgandy) · [Explore the storefront ↗](https://burgandystore.pages.dev/)
 
-**GazlVolunteer** · Freelance .NET Backend Developer  
+**GazlVolunteer** · Freelance .NET Backend Developer<br>
 April – November 2024
 
 I worked in a four-person team and deployed the backend for a Saudi volunteer platform. I implemented volunteer and association workflows, role-based access, account recovery and notifications.
@@ -144,6 +143,8 @@ My Computer Science graduation project, graded **Excellent**. I worked on the AS
 
 [Explore my public repositories ↗](https://github.com/uosefahmed22?tab=repositories)
 
+![Contribution snake](https://raw.githubusercontent.com/uosefahmed22/uosefahmed22/profile-activity/snake.svg)
+
 [![GitHub contribution streak](https://streak-stats.demolab.com?user=uosefahmed22&theme=tokyonight&hide_border=true)](https://github.com/uosefahmed22#js-contribution-activity)
 
 ## Education
@@ -164,6 +165,6 @@ My Computer Science graduation project, graded **Excellent**. I worked on the AS
 
 **Have a .NET role or a project in mind?**
 
-[Email me](mailto:uosefahmed0022@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/youssef-ahmed-eg/) · [Back to top ↑](#youssef-ahmed)
+[Email me](mailto:uosefahmed0022@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/youssef-ahmed-eg/) · [Back to top ↑](#top)
 
 </div>

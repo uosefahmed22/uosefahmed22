@@ -1,0 +1,53 @@
+name: Profile contribution snake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "25 3 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/snake.yml"
+permissions:
+  contents: read
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-dark&color_snake=#a78bfa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snake
+          path: dist/snake.svg
+          if-no-files-found: error
+  publish:
+    needs: generate
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Switch to generated assets branch
+        run: |
+          if git ls-remote --exit-code --heads origin profile-activity; then
+            git fetch --depth=1 origin profile-activity
+            git switch -c profile-activity FETCH_HEAD
+          else
+            git switch --orphan profile-activity
+          fi
+      - uses: actions/download-artifact@v4
+        with:
+          name: snake
+      - name: Publish updated animation
+        run: |
+          test -s snake.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snake.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh contribution animation"
+          git push origin HEAD:profile-activity
