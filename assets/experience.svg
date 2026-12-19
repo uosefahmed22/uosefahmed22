@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 86" width="960" height="86" font-family="Arial,sans-serif" fill="#10193a">
+<defs><pattern id="rule" width="960" height="34" patternUnits="userSpaceOnUse">
+<rect width="960" height="34" fill="white"/><path d="M0 24H960" stroke="#dce6ff"/></pattern></defs>
+<rect width="960" height="100%" fill="url(#rule)"/><path d="M30 0V350" stroke="#e0b6f7" stroke-width="2"/>
+
+    <rect x="62" y="19" width="315" height="58" rx="7" fill="#10193a" opacity=".09"/>
+    <rect x="58" y="14" width="315" height="58" rx="7" fill="white" stroke="#10193a"/>
+    <path d="M325 16l64 30 10-21-65-25z" fill="#ffe08a" opacity=".94"/>
+    <text x="82" y="54" font-weight="bold" font-size="26" fill="#095ced">01</text>
+    <text x="137" y="55" font-weight="bold" font-size="33" letter-spacing="-1">Experience</text>
+    <path d="M926 16H960V70H926L937 43Z" fill="#ffe08a"/>
+</svg>

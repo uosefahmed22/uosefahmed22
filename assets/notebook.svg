@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 324" width="960" height="324" font-family="Arial,sans-serif" fill="#10193a">
+<defs><pattern id="rule" width="960" height="34" patternUnits="userSpaceOnUse">
+<rect width="960" height="34" fill="white"/><path d="M0 24H960" stroke="#dce6ff"/></pattern></defs>
+<rect width="960" height="100%" fill="url(#rule)"/><path d="M30 0V350" stroke="#e0b6f7" stroke-width="2"/>
+
+<text x="67" y="65" font-size="23" font-weight="bold" fill="#095ced">Cairo, Egypt</text>
+<g font-size="51" font-weight="900" letter-spacing="-2">
+  <text x="65" y="136">Youssef Ahmed</text>
+  <text x="65" y="197">.NET Backend</text>
+  <text x="65" y="258">Developer<tspan fill="#095ced">.</tspan></text>
+</g>
+<g transform="rotate(-1 710 160)">
+  <rect x="535" y="70" width="380" height="205" fill="#10193a" opacity=".09" rx="12"/>
+  <rect x="529" y="63" width="380" height="205" fill="white" stroke="#10193a" stroke-width="1.5" rx="12"/>
+  <path fill="#ffe38f" opacity=".9" d="M551 55l109 -14 3 29-109 13z"/>
+  <text x="554" y="119" font-size="25" font-weight="bold">KHABEER Group</text>
+  <text x="554" y="152" font-size="20" fill="#415277">Hospital Information System</text>
+  <g transform="translate(553 181) scale(.85)">
+  <style>
+    .flow {stroke-dasharray: 18 134; animation: run 3s linear infinite}
+    @keyframes run {to {stroke-dashoffset: -304}}
+    @media(prefers-reduced-motion:reduce){.flow{animation:none}}
+  </style>
+  <path d="M40 32H350" stroke="#bed1fb" stroke-width="3"/>
+  <path class="flow" d="M40 32H350" stroke="#0a5cf4" stroke-width="4"/>
+  <g stroke="#152044" stroke-width="1.5">
+    <rect x="2" y="7" width="80" height="50" rx="9" fill="#ffedab"/>
+    <rect x="155" y="7" width="80" height="50" rx="9" fill="#c6efda"/>
+    <rect x="308" y="7" width="80" height="50" rx="9" fill="#ffd5e3"/>
+  </g>
+  <g fill="#101938" font-family="Consolas,monospace" font-weight="bold" font-size="21" text-anchor="middle">
+    <text x="42" y="39">{ }</text><text x="195" y="39">API</text><text x="348" y="39">SQL</text>
+  </g>
+</g>
+</g>
+</svg>
