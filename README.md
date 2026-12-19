@@ -1,162 +1,169 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:3b82f6&height=200&section=header&text=Youssef%20Ahmed&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Junior%20.NET%20Backend%20Developer%20%7C%20Cairo,%20Egypt&descSize=18&descAlignY=55&descColor=93c5fd" width="100%" alt="Youssef Ahmed - Junior .NET Backend Developer" />
+# Youssef Ahmed
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&repeat=true&width=820&height=90&lines=Building+secure+and+tested+ASP.NET+Core+APIs;Delivering+Angular+21+applications+with+real+API+integration;173+.NET+tests+%2B+140+Angular+tests+in+ZadElealm;Open+to+Junior+.NET+Backend+opportunities" alt="Development highlights" />
-</a>
+**.NET Backend Developer** · Cairo, Egypt · Open to remote work and relocation
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1F4E79?style=flat-square&logo=githubpages&logoColor=white)](https://uosefahmed22.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-ahmed-eg/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:uosefahmed0022@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2800&pause=1600&color=8375ED&center=true&vCenter=true&width=485&height=48&lines=GET+%2Fprofile+%E2%86%92+200+OK;C%23+%2B+ASP.NET+Core+%2B+SQL+Server;From+HTTP+requests+to+SQL+queries" alt="C# • ASP.NET Core • SQL Server" />
+
+[**Portfolio ↗**](https://uosefahmed22.github.io/)　·　[**LinkedIn ↗**](https://www.linkedin.com/in/youssef-ahmed-eg/)　·　[**Email me**](mailto:uosefahmed0022@gmail.com)
+
+[Experience](#experience)　/　[Projects](#projects)　/　[Stack](#stack)　/　[Activity](#activity)　/　[Education](#education)
 
 </div>
 
-## About Me
+I build ASP.NET Core APIs for hospital software at **KHABEER Group**. Before that, I built a fashion reservation system for an Egyptian client and a volunteer platform for a Saudi client.
 
-I am a **Junior .NET Backend Developer** and Computer Science graduate based in Cairo, Egypt. I build secure, maintainable web applications with **ASP.NET Core, EF Core, SQL Server, and Angular**, backed by automated unit and integration tests.
+<details>
+<summary><b>How I approach a backend problem</b> · Example from healthcare</summary>
 
-- Delivered software for real clients and coordinated work across a four-person product team.
-- Built complete backend systems, MVC administration dashboards, and responsive Angular applications connected to real APIs.
-- Implemented authentication, authorization, refresh-token rotation, OTP recovery, background services, cloud media, email workflows, and CI pipelines.
-- Released projects to real user pilots, including **100+ users** on ZadElealm and **200+ registrations** on BNS360.
-- **Military service completed**; available for Junior .NET Backend, Graduate Software Engineer, relocation, and remote opportunities.
+A reservation list needs a page of results and a total count. Loading every matching record into memory makes both operations more expensive as the list grows.
 
-```yaml
-Education:  B.Sc. in Computer Science, Beni Suef University (2020-2024)
-Grade:      Very Good
-Training:   ITI .NET Backend Developer Track - 120 hours
-Location:   Cairo, Egypt
-Target:     Junior .NET Backend Developer / Graduate Software Engineer
-```
+I moved counting and pagination to SQL Server, used ID-based subqueries to avoid duplicate rows, and loaded related data in batches to avoid a query per record.
 
-## Technical Skills
+</details>
 
-### Backend and Data
+## Experience
 
-`C#` `ASP.NET Core Web API` `ASP.NET Core MVC` `EF Core` `LINQ` `SQL Server` `REST APIs` `Swagger/OpenAPI`
+**KHABEER Group** · .NET Backend Developer  
+October 2026 – Present
 
-### Frontend
+I work on a multi-tenant hospital information system. I built the Nutrition Plan module from the EF Core data model through the REST endpoints.
 
-`Angular 21` `TypeScript` `JavaScript` `RxJS` `Signals` `Reactive Forms` `HTML5` `CSS3` `Responsive RTL UI` `API Integration`
+<details>
+<summary>Explore the implementation</summary>
 
-### Security and Architecture
+- **Business rules** — Account-specific codes, activation and expiry dates, and calorie validation.
+- **Diagnostics** — Structured Serilog logs and correlation IDs to trace requests across log entries.
+- **API compatibility** — Arabic and English validation messages while preserving existing response contracts.
 
-`ASP.NET Core Identity` `JWT` `Refresh Tokens` `RBAC` `CQRS` `MediatR` `Repository` `Unit of Work` `Specification` `Dependency Injection` `SOLID`
+</details>
 
-### Testing and Reliability
+**Burgandy Store** · Freelance .NET Developer  
+April – September 2026
 
-`xUnit` `Moq` `Vitest` `Unit Testing` `Integration Testing` `SQLite` `SQL Server/LocalDB` `Serilog` `Global Exception Handling`
+I delivered the reservation API and MVC admin dashboard, then integrated the Angular storefront. Customers can track reservations without creating an account.
 
-### Tools and Integrations
+[Source code](https://github.com/uosefahmed22/Burgandy) · [Explore the storefront ↗](https://burgandystore.pages.dev/)
 
-`Git` `GitHub` `GitHub Actions` `Docker Compose` `Postman` `Cloudinary` `MailKit/SMTP` `QuestPDF` `AutoMapper`
+**GazlVolunteer** · Freelance .NET Backend Developer  
+April – November 2024
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css,docker,git,github,postman,visualstudio,vscode&theme=dark" alt="Core development tools" />
-</div>
+I worked in a four-person team and deployed the backend for a Saudi volunteer platform. I implemented volunteer and association workflows, role-based access, account recovery and notifications.
 
-## Freelance Experience
+[Source code](https://github.com/uosefahmed22/GazlVolunteer)
 
-### Burgandy Store - Freelance Full-Stack .NET Developer
+## Projects
 
-- Built and delivered a fashion reservation platform consisting of an **ASP.NET Core Web API**, **MVC admin dashboard**, and responsive **Angular 21 storefront**.
-- Implemented reservation lifecycle rules, filtering, pagination, discounts, customer penalties, background cancellation, and discount-expiration services.
-- Added **19 unit tests and one SQL Server integration test**, with GitHub Actions CI and Docker Compose support.
-- Delivered the application to the client; public launch is pending client-provided product photography.
+### Tawazon · Nutrition and fitness
 
-**Tech:** `.NET 10` `ASP.NET Core Web API/MVC` `Angular 21` `EF Core` `SQL Server` `xUnit` `Docker Compose` `GitHub Actions` `Cloudinary`
+An Arabic app for tracking meals, exercise and progress. The meal builder guides users through food choices to estimate a meal.
 
-[View Repository](https://github.com/uosefahmed22/Burgandy) | [Live Demo](https://burgandystore.pages.dev/)
+<details>
+<summary><b>Follow a meal estimate through the API</b></summary>
 
----
+~~~http
+GET  /api/v1/meal-builder/categories
+GET  /api/v1/meal-builder/categories/{categoryKey}
+POST /api/v1/meal-builder/estimate
+~~~
 
-### GazlVolunteer - Freelance .NET Backend Developer and Team Lead
+The client requests a category and its questions. The authenticated endpoint maps the answers and quantities into a service input. The meal builder service calculates the estimate and the controller returns the result.
 
-- Delivered and deployed a paid volunteer-management API for a Saudi client.
-- Gathered requirements and coordinated delivery across a four-person UI, frontend, design, and backend team.
-- Built **40+ endpoints** for volunteer opportunities and cases, civil associations, complaints, database-backed notifications, and three-role access control.
-- Implemented Identity, JWT access tokens, refresh-token revocation, email confirmation, OTP password recovery, and Cloudinary media management.
+**Built with** ASP.NET Core · EF Core · Angular
 
-**Tech:** `.NET 8` `ASP.NET Core Web API` `EF Core` `SQL Server` `Identity` `JWT` `Cloudinary` `MailKit` `xUnit`
+</details>
 
-[View Repository](https://github.com/uosefahmed22/GazlVolunteer)
+### ZadElealm · Arabic learning platform
 
-## Featured Projects
+Students can follow courses, take timed assessments and download PDF certificates. The server scores submissions and tracks progress.
 
-### ZadElealm Educational Platform
+[Browse source](https://github.com/uosefahmed22/ZadElealm)
 
-An Arabic-first Islamic education platform released to an initial pilot of **100+ users**. I built the complete platform: the ASP.NET Core API, Angular 21 student application, and secured MVC administration dashboard.
+<details>
+<summary>Explore architecture and testing</summary>
 
-- Responsive RTL student experience for authentication, course discovery, enrollment, favorites, learning progress, quizzes, timed assessments, leaderboards, achievements, reviews, support, and account management.
-- Onion-style layered backend with CQRS/MediatR, repositories, specifications, EF Core, JWT authentication, refresh-token rotation, RBAC, Cloudinary, and SMTP workflows.
-- Private PDF certificate generation and authenticated downloads using QuestPDF.
-- **173 passing .NET tests** across unit and integration suites, plus **140 passing Angular tests** with Vitest.
+- **Application** — Onion Architecture with CQRS and MediatR.
+- **Access** — JWT authentication, OTP verification and rate limiting.
+- **Delivery** — Angular student app, MVC administration and QuestPDF certificates.
+- **Testing** — Backend unit and integration tests with xUnit.
 
-**Tech:** `.NET 8` `ASP.NET Core Web API/MVC` `Angular 21` `TypeScript` `RxJS` `EF Core` `SQL Server` `CQRS` `MediatR` `xUnit` `Vitest` `QuestPDF`
-
-[View Repository](https://github.com/uosefahmed22/ZadElealm)
-
----
+</details>
 
 ### Gym Management API
 
-An ASP.NET Core API covering memberships, classes, attendance, workouts, nutrition plans, BMI tracking, feedback, and notifications.
+An ASP.NET Core API for memberships, classes, attendance, workouts and nutrition plans.
 
-- **64 endpoints** across 14 controllers.
-- Identity, JWT, rotating refresh tokens, RBAC, email verification, and TOTP password recovery.
-- Serilog, centralized exception handling, EF Core soft-delete interception, pagination, and performance indexes.
-- **106 automated tests:** 103 unit tests and 3 SQL Server/LocalDB integration tests.
+[Browse source](https://github.com/uosefahmed22/GymMangamentSystem)
 
-**Tech:** `.NET 8` `EF Core` `SQL Server` `Identity` `JWT` `Serilog` `Cloudinary` `MailKit` `xUnit`
+<details>
+<summary>Explore access control and reliability</summary>
 
-[View Repository](https://github.com/uosefahmed22/GymMangamentSystem)
+ASP.NET Core Identity handles accounts. Role-based permissions control access, refresh tokens support session renewal, and OTPs support account recovery. Centralized error handling keeps responses consistent across endpoints.
+
+</details>
+
+<details>
+<summary><b>More projects</b> · DailyTracker and BNS360</summary>
+
+#### DailyTracker
+
+A personal planner with independent study queues. Each track opens its oldest incomplete assignment. Finishing one advances that track without changing the original assignment dates.
+
+#### BNS360
+
+My Computer Science graduation project, graded **Excellent**. I worked on the ASP.NET Core backend for discovering local businesses and craftspeople in a four-person team.
+
+[Browse BNS360](https://github.com/uosefahmed22/BNS360)
+
+</details>
+
+## Stack
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,git,docker,githubactions,postman,angular,ts&theme=dark&perline=8" width="360" alt="C#, .NET, Git, Docker, GitHub Actions, Postman, Angular and TypeScript" />
+
+| Area | Technologies |
+| --- | --- |
+| Backend | C#, .NET 8/10, ASP.NET Core Web API, MVC |
+| Data | EF Core, LINQ, SQL Server, T-SQL |
+| Security and testing | Identity, JWT, RBAC, xUnit, Moq |
+| Delivery | Docker, GitHub Actions, Azure DevOps |
+| Frontend integration | Angular, TypeScript |
+
+<details>
+<summary>More tools and patterns</summary>
+
+- **Performance** — Query optimization, Redis, HybridCache, in-memory caching
+- **Messaging and real-time updates** — MassTransit, RabbitMQ, SignalR
+- **Architecture** — CQRS, MediatR, Repository, Unit of Work, Specification
+- **Diagnostics and API documentation** — Serilog, Swagger, OpenAPI
+
+</details>
+
+## Activity
+
+[Explore my public repositories ↗](https://github.com/uosefahmed22?tab=repositories)
+
+[![GitHub contribution streak](https://streak-stats.demolab.com?user=uosefahmed22&theme=tokyonight&hide_border=true)](https://github.com/uosefahmed22#js-contribution-activity)
+
+## Education
+
+**B.Sc. in Computer Science** · Beni Suef University · 2020–2024 · Very Good
+
+<details>
+<summary>Training · ITI and Metigator</summary>
+
+- **ITI** — .NET Backend Developer Track · 120 hours · 2023
+- **Metigator** — Mastering ASP.NET Core · 38 hours · 2026
+
+</details>
 
 ---
 
-### BNS360 - Graduation Project
-
-Led a four-person team and built the backend for a local discovery platform covering businesses, craftspeople, properties, jobs, favorites, ratings, and reviews.
-
-- **73 API endpoints** with four-role authorization and refresh-token authentication.
-- Cloudinary media uploads and MailKit email workflows.
-- The deployed pilot recorded **200+ registrations**.
-- Graduation project grade: **Excellent**.
-
-**Tech:** `.NET 8` `ASP.NET Core Web API` `EF Core` `SQL Server` `Identity` `JWT` `Cloudinary` `MailKit`
-
-[View Repository](https://github.com/uosefahmed22/BNS360)
-
-## GitHub Statistics
-
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=uosefahmed22&theme=react&hide_border=true&v=2" alt="GitHub contribution streak" width="495" />
+**Have a .NET role or a project in mind?**
 
-<br /><br />
-
-<img src="https://github-readme-stats-orpin-omega-99.vercel.app/api?username=uosefahmed22&theme=react&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub statistics" width="495" />
-
-<br /><br />
-
-<img src="https://github-readme-stats-orpin-omega-99.vercel.app/api/top-langs/?username=uosefahmed22&card_width=495&langs_count=7&layout=compact&theme=react&hide_border=true" alt="Most used languages" width="495" />
-
-</div>
-
-## Contact
-
-<div align="center">
-
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:uosefahmed0022@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/youssef-ahmed-eg/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1F4E79?style=for-the-badge&logo=githubpages&logoColor=white)](https://uosefahmed22.github.io/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201032043047)
-
-<br />
-
-![Profile Views](https://komarev.com/ghpvc/?username=uosefahmed22&color=3b82f6&style=for-the-badge&label=PROFILE+VIEWS)
-[![GitHub Followers](https://img.shields.io/github/followers/uosefahmed22?style=for-the-badge&logo=github&color=3b82f6&labelColor=0f172a)](https://github.com/uosefahmed22?tab=followers)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:1e3a5f,100:0f172a&height=120&section=footer" width="100%" alt="Footer" />
+[Email me](mailto:uosefahmed0022@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/youssef-ahmed-eg/) · [Back to top ↑](#youssef-ahmed)
 
 </div>
